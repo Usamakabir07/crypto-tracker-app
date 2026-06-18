@@ -5,7 +5,7 @@ class SplashRoute extends PageRouteInfo<void> {
     : super(SplashRoute.name, initialChildren: children);
   static const String name = 'SplashRoute';
   static PageInfo page = PageInfo(name, builder: _buildSplash);
-  static Widget _buildSplash(RouteData data) => const _i1.SplashPage();
+  static Widget _buildSplash(RouteData data) => const i1.SplashPage();
 }
 
 class CoinListRoute extends PageRouteInfo<void> {
@@ -13,7 +13,7 @@ class CoinListRoute extends PageRouteInfo<void> {
     : super(CoinListRoute.name, initialChildren: children);
   static const String name = 'CoinListRoute';
   static const PageInfo page = PageInfo(name, builder: _buildCoinList);
-  static Widget _buildCoinList(RouteData data) => const _i2.CoinListPage();
+  static Widget _buildCoinList(RouteData data) => const i2.CoinListPage();
 }
 
 class CoinDetailRouteArgs {
@@ -37,6 +37,6 @@ class CoinDetailRoute extends PageRouteInfo<CoinDetailRouteArgs> {
   static const PageInfo page = PageInfo(name, builder: _buildCoinDetail);
   static Widget _buildCoinDetail(RouteData data) {
     final args = data.argsAs<CoinDetailRouteArgs>();
-    return _i3.CoinDetailPage(coinId: args.coinId);
+    return i3.CoinDetailPage(coinId: args.coinId);
   }
 }

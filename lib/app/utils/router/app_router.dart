@@ -1,8 +1,8 @@
 import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
-import '../../pages/splash_page/splash_page.dart' as _i1;
-import '../../pages/coin_list_page/coin_list_page.dart' as _i2;
-import '../../pages/coin_detail_page/coin_detail_page.dart' as _i3;
+import '../../pages/splash_page/splash_page.dart' as i1;
+import '../../pages/coin_list_page/coin_list_page.dart' as i2;
+import '../../pages/coin_detail_page/coin_detail_page.dart' as i3;
 
 part 'app_router.gr.dart';
 
